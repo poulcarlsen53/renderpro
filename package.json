@@ -1,0 +1,13 @@
+{
+  "name": "gcp-xhttp-relay",
+  "version": "1.0.0",
+  "description": "High-performance XHTTP and WebSocket relay for Google Cloud Run",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "git": "^0.1.5",
+    "http-proxy": "^1.18.1"
+  }
+}
